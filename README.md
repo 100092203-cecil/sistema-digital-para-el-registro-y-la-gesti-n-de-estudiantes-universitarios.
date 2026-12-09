@@ -1,16 +1,6 @@
-Sistema web de gestión y venta de materiales eléctricos
-Este sistema digital está diseñado para facilitar la administración de un negocio de materiales eléctricos. Permitirá registrar productos, consultar precios, controlar el inventario, gestionar ventas y recibir pedidos de los clientes.
-Registrar y administrar productos eléctricos.
-
-Consultar precios y disponibilidad de materiales.
-
-Controlar las entradas y salidas del inventario.
-
-Registrar las ventas realizadas.
-
-Gestionar la información de los clientes.
-
-Recibir y administrar pedidos.
-
-Buscar productos por nombre o categoría.
-Desarrollar un sistema web para un negocio de materiales eléctricos que permita mejorar la organización y administración del negocio, facilitando el registro de productos, el control del inventario, la consulta de precios, el registro de ventas y la gestión de pedidos. Su finalidad es ahorrar tiempo, reducir errores y ofrecer un mejor servicio a los clientes.
+Nuvexa Campus es un sistema digital diseñado para facilitar el registro y la gestión de estudiantes universitarios. Su propósito es ofrecer una plataforma que permita a los estudiantes acceder de manera segura a sus cuentas, recuperar sus contraseñas y gestionar sus procesos académicos de forma organizada, rápida y eficiente.
+¿Qué permite hacer Nuvexa Campus?
+1. Inicio de sesión: permite que los estudiantes ingresen utilizando su matrícula o nombre de usuario y contraseña.
+2. Recuperación de contraseña: permite recuperar el acceso a la cuenta cuando el estudiante olvida su contraseña.
+3. Registro de estudiantes: facilita el registro de información de los estudiantes.
+4. Acceso a servicios académicos: permite gestionar el acceso a los servicios de la universidad.
